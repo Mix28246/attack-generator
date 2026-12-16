@@ -1,0 +1,112 @@
+{
+  "start_time": "2026-10-01 00:00:00",
+  "end_time": "2026-10-07 23:59:59",
+  "normal_events": 10000,
+  "seed": 42,
+  "max_attack_share": 0.05,
+  "accounts": [
+    "ivanov",
+    "petrova",
+    "sidorov",
+    "kuznetsova",
+    "smirnov",
+    "popova",
+    "volkov",
+    "morozova",
+    "admin",
+    "backup_svc"
+  ],
+  "user_ips": [
+    "10.0.1.11",
+    "10.0.1.12",
+    "10.0.1.13",
+    "10.0.1.14",
+    "10.0.1.15",
+    "10.0.1.16",
+    "10.0.1.17",
+    "10.0.1.18"
+  ],
+  "server_ips": [
+    "10.0.0.5",
+    "10.0.0.10",
+    "10.0.0.20",
+    "10.0.0.30"
+  ],
+  "attacker_ips": [
+    "198.51.100.23",
+    "203.0.113.45",
+    "192.0.2.77"
+  ],
+  "normal": {
+    "login_failure_rate": 0.03,
+    "type_weights": {
+      "login": 0.3,
+      "connection": 0.5,
+      "data_transfer": 0.2
+    },
+    "ports": [
+      22,
+      53,
+      80,
+      443,
+      445,
+      3389,
+      5432
+    ],
+    "bytes": [
+      1000,
+      20000000
+    ]
+  },
+  "scenarios": {
+    "brute_force": {
+      "count": 10,
+      "failed_attempts": [
+        5,
+        15
+      ],
+      "interval_sec": [
+        1,
+        5
+      ],
+      "success_delay_sec": [
+        2,
+        10
+      ]
+    },
+    "port_scan": {
+      "count": 5,
+      "ports_count": [
+        20,
+        50
+      ],
+      "port_range": [
+        1,
+        1024
+      ],
+      "interval_sec": [
+        0,
+        2
+      ]
+    },
+    "exfiltration": {
+      "count": 10,
+      "transfers": [
+        3,
+        6
+      ],
+      "login_delay_sec": [
+        30,
+        300
+      ],
+      "interval_sec": [
+        10,
+        60
+      ],
+      "bytes": [
+        500000000,
+        2000000000
+      ]
+    }
+  }
+}

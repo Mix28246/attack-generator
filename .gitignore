@@ -1,18 +1,17 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
 
-# Other files and folders
-.settings/
+# Generated output
+/output/
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# IDE and operating system
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Logs
+*.log
